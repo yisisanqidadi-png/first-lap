@@ -42,4 +42,7 @@ jobs:
           PY
 
       - name: The composition patch points at the package name
-        run: grep -q "name: 'dsh-hearing'" cordis.patch.yml && echo 'cordis.patch.yml ok'
+        run: |
+          grep -q "name: 'dsh-hearing'" cordis.patch.yml
+          echo 'cordis.patch.yml ok'
+
