@@ -10,7 +10,10 @@
 > **平台**：Windows 10/11（依赖 `setup.ps1`、路径围栏与 `taskkill /T`，暂不支持 macOS/Linux）。
 > **前置**：Python 3.11、Node.js（随 DSH 提供）、首次构建约需下载 370 MB（依赖 + Whisper small 权重）。
 
-![六帧拼成一张带时间码的 contact sheet（样例视频，非真实素材）](docs/preview.png)
+![六帧拼成一张带时间码的 contact sheet（片段来自开放电影 Caminandes: Gran Dillama）](docs/preview.jpg)
+
+> 示例画面来自 Blender 开放电影《Caminandes: Gran Dillama》（© Blender Foundation，CC-BY 3.0），
+> 仅截取若干帧拼接用于演示；片尾的演职员表也正好演示了「画面文字识别」这个场景。
 
 ## 六个工具
 
