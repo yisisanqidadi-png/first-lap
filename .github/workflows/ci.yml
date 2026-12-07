@@ -1,0 +1,45 @@
+name: CI
+
+# The full host smoke test needs Windows + a Python venv + the Whisper weights,
+# so CI only guards the syntax and metadata that would break an install.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Python syntax
+        run: python -m py_compile py/ears.py test/make-sample.py
+
+      - name: JavaScript syntax
+        run: |
+          node --check lib/index.js
+          node --check test/host-smoke.mjs
+          node --check test/dsh-tools-contract.mjs
+
+      - name: package.json is valid JSON with the DSH bundle patch
+        run: |
+          python - <<'PY'
+          import json
+          pkg = json.load(open('package.json', encoding='utf-8'))
+          assert pkg['main'] == 'lib/index.js'
+          assert pkg['dsh']['bundle']['patch'] == './cordis.patch.yml'
+          assert (pkg['name'], pkg['license']) == ('dsh-hearing', 'MIT')
+          print('package.json ok')
+          PY
+
+      - name: The composition patch points at the package name
+        run: grep -q "name: 'dsh-hearing'" cordis.patch.yml && echo 'cordis.patch.yml ok'

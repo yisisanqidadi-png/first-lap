@@ -1,5 +1,8 @@
 # dsh-hearing
 
+[![CI](https://github.com/yisisanqidadi-png/first-lap/actions/workflows/ci.yml/badge.svg)](https://github.com/yisisanqidadi-png/first-lap/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 给 DeepSeek Harness 装一对**本地耳朵和眼睛**：把音频/视频里的语音转成文字，把画面里的字读出来，再把视频抽成图片。
 
 默认完全离线。唯一的联网入口是 `media_fetch`（你给链接时才用），且只访问你给的那个地址。
