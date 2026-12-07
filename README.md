@@ -68,14 +68,16 @@
 
 ### 从 GitHub 安装（给用户）
 
+> 仓库名是 `first-lap`，包名是 `dsh-hearing`——pnpm 按 package.json 里的名字安装，下面两条命令写的是仓库地址。
+
 ```powershell
 # 1. 先构建运行时（一次）：venv + 依赖 + small 权重，约 370 MB
-git clone https://github.com/<you>/dsh-hearing.git
+git clone https://github.com/yisisanqidadi-png/first-lap.git dsh-hearing
 cd dsh-hearing
 .\setup.cmd          # 双击也行；内部用 -ExecutionPolicy Bypass 绕过脚本策略
 
 # 2. 装进桌面 profile（pnpm 会把它作为依赖拉下来）
-dsh plugin --profile desktop add github:<you>/dsh-hearing
+dsh plugin --profile desktop add github:yisisanqidadi-png/first-lap
 ```
 
 装完刷新或重启 DSH，新会话里就能调用这六个工具。

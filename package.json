@@ -6,6 +6,14 @@
   "description": "Local ears and eyes for DeepSeek Harness: offline transcription with faster-whisper, subtitle extraction, OCR, contact-sheet frames, and a guarded media fetcher. Windows, no HTTP routes, no keys.",
   "license": "MIT",
   "author": "mxy15",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yisisanqidadi-png/first-lap.git"
+  },
+  "homepage": "https://github.com/yisisanqidadi-png/first-lap#readme",
+  "bugs": {
+    "url": "https://github.com/yisisanqidadi-png/first-lap/issues"
+  },
   "keywords": [
     "dsh",
     "deepseek-harness",
