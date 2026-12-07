@@ -14,6 +14,7 @@
 
 > 示例画面来自 Blender 开放电影《Caminandes: Gran Dillama》（© Blender Foundation，CC-BY 3.0），
 > 仅截取若干帧拼接用于演示；片尾的演职员表也正好演示了「画面文字识别」这个场景。
+> 素材许可与第三方依赖清单见 [docs/CREDITS.md](docs/CREDITS.md)。
 
 ## 六个工具
 
