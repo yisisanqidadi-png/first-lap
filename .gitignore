@@ -1,0 +1,20 @@
+# Runtime artefacts — never committed
+.dsh-hearing/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Test output (regenerate with: node test/host-smoke.mjs)
+test/out/
+test/*.transcript.md
+test/*.subtitle.md
+test/*.ocr.md
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/

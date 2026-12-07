@@ -1,0 +1,52 @@
+{
+  "name": "dsh-hearing",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Local ears and eyes for DeepSeek Harness: offline transcription with faster-whisper, subtitle extraction, OCR, contact-sheet frames, and a guarded media fetcher. Windows, no HTTP routes, no keys.",
+  "license": "MIT",
+  "author": "mxy15",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "whisper",
+    "transcription",
+    "subtitle",
+    "ocr",
+    "ffmpeg"
+  ],
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "py",
+    "docs",
+    "cordis.patch.yml",
+    "setup.ps1",
+    "setup.cmd",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "win32"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/host-smoke.mjs",
+    "selftest": "powershell -NoProfile -ExecutionPolicy Bypass -File test/selftest.ps1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  }
+}

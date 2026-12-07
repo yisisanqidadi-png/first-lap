@@ -1,0 +1,6 @@
+# dsh-hearing: composition patch applied by `dsh plugin add`.
+#
+# The package name is quoted because a YAML scalar cannot start with `@`.
+- insert:
+    - id: dsh-hearing
+      name: 'dsh-hearing'
